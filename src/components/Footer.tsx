@@ -57,13 +57,13 @@ const Footer = () => {
           <div>
             <h3 className="font-heading font-semibold mb-4">Redes Sociais</h3>
             <a
-              href="https://instagram.com/colegioportinari"
+              href="https://www.instagram.com/colegioportinariboituva?igsh=aHg0dW44dWQxdnFu"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors"
             >
               <Instagram className="h-5 w-5" />
-              <span>@colegioportinari</span>
+              <span>@colegioportinariboituva</span>
             </a>
           </div>
         </div>

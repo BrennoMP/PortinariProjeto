@@ -123,12 +123,12 @@ Mensagem: ${formData.mensagem}`;
                         <h3 className="font-semibold mb-1">Instagram</h3>
                         <p className="text-sm text-muted-foreground">
                           <a 
-                            href="https://instagram.com/colegioportinari" 
+                            href="https://www.instagram.com/colegioportinariboituva?igsh=aHg0dW44dWQxdnFu" 
                             target="_blank" 
                             rel="noopener noreferrer"
                             className="hover:text-primary"
                           >
-                            @colegioportinari
+                            @colegioportinariboituva
                           </a>
                         </p>
                       </div>
@@ -140,7 +140,7 @@ Mensagem: ${formData.mensagem}`;
                 <Card>
                   <CardContent className="p-0">
                     <iframe
-                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.5!2d-47.6736!3d-23.2828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDE2JzU4LjEiUyA0N8KwNDAnMjUuMCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                      src="https://maps.app.goo.gl/v5iXPTPAxiwKrStKA"
                       width="100%"
                       height="300"
                       style={{ border: 0 }}
